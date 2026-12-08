@@ -1,0 +1,56 @@
+.network{
+    padding: 50px 0;
+    text-align: center;
+
+    &__container{
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    &__header{
+        max-width: 555px;
+        margin: 0 auto 155px;
+    }
+
+    &__title{
+        max-width: 385px;
+        margin: 0 auto 20px;
+        font-weight: 500;
+        font-family: Rubik;
+        font-size: 35px;
+        line-height: 1.43;
+        color: #0B123A;
+    }
+
+    &__description{
+        font-weight: 400;
+        font-size: 16px;
+        font-family: Rubik;
+        line-height: 1.87;
+        color: #4f5665;
+    }
+
+    &__map{
+        max-width: 1060px;
+        margin: 0 auto 35px;
+
+        img{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+
+    &__sponsors{
+        max-width: 1135px;
+        margin: 0 auto;
+
+        img{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+}
+

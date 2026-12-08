@@ -1,0 +1,193 @@
+.reviews{
+    padding: 50px 0 65px;
+
+    &__container{
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    &__header{
+        max-width: 555px;
+        margin: 0 auto 60px;
+        text-align: center;
+    }
+    &__title{
+        max-width: 448px;
+        margin: 0 auto 20px;
+        font-weight: 500;
+        font-family: Rubik;
+        font-size: 35px;
+        line-height: 1.43;
+        color: #0B123A;
+    }
+
+    &__description{
+        font-family: Rubik;
+        font-size: 16px;
+        line-height: 1.87;
+        color: #4f5665;
+    }
+
+    &__cards{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+        margin-bottom: 60px;
+    }
+
+    &__controls{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 60px;
+    }
+
+    &__dots{
+        display: flex;
+        gap: 15px;
+    }
+
+    &__dot{
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        border-color: #dde0e4;
+        cursor: pointer;
+
+        &--active{
+            width: 45px;
+            border-radius: 45px;
+            background-color: #f53838;
+        }
+    }
+
+    &__arrows{
+        display: flex;
+        gap: 20px;
+    }
+
+    &__arrow{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border: 2px solid #f53838;
+        background-color: transparent;
+        color: #f53838;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        padding: 0;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+           border-color: #f53838;
+           color: #ffffff;
+           box-shadow: 0 14px 44px rgba(14, 20, 34, 0.08);
+        }
+    }
+}
+
+.review-card{
+    padding: 30px;
+    border-color: #ffffff;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+
+    &:hover,
+    &--active{
+        border-color: #f53838;
+        box-shadow: 0 30px 60px rgba(13, 16, 37, 0.06);
+    }
+
+    &__top{
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    &__avatar{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 20px;
+    }
+
+    &__info{
+        text-align: left;
+    }
+
+    &__name{
+        margin: 0 0 5px;
+        font-weight: 500;
+        font-size: 18px;
+        color: #0B123A;
+    }
+
+    &__location{
+        font-size: 14px;
+        color: #4f5665;
+    }
+
+    &__rating{
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 16px;
+        color: #0B123A;
+    }
+
+    &__text{
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.87;
+        color: #0B123A;
+        text-align: left;
+    }
+}
+@media (max-width: 992px) {
+  .testimonials__cards {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 20px;
+    padding-bottom: 16px;
+  }
+
+  .review-card {
+    min-width: 300px;
+    scroll-snap-align: start;
+  }
+}
+@media (max-width: 768px) {
+  .network__title {
+    font-size: 28px;
+  }
+
+  .networkmap, .networksponsors {
+    margin-top: 30px;
+  }
+}
+@media (max-width: 1024px) {
+  .pricing__cards {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .plan-card {
+    width: calc(50% - 24px);
+    min-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .plan-card {
+    width: 100%;
+    padding: 40px 20px;
+  }
+}
